@@ -1,8 +1,6 @@
 # UD2 — Estudi Iker Garcia
 
-Aquest repositori correspon al contingut de l'arxiu `UD2_estudio_IkerGarcia(1)(1).zip`.
-
-> Inventari del ZIP rebut. Els documents binaris originals (.odt, .docx i .ott) encara no s'han pogut transferir mitjançant aquesta connexió; aquest README conserva la seva estructura i noms perquè es pugui completar la pujada sense perdre la referència.
+Aquest repositori correspon al contingut de l'arxiu `UD2_estudio_IkerGarcia
 
 ## Estructura inclosa a l'arxiu
 
@@ -46,7 +44,3 @@ Aquest repositori correspon al contingut de l'arxiu `UD2_estudio_IkerGarcia(1)(1
 - 07_fons_imatge.ott
 
 ### Windows/Microsoft Office
-- Carpeta inclosa al ZIP, sense documents.
-
----
-Aquest inventari s'ha creat automàticament a partir dels noms de fitxer del ZIP proporcionat.
